@@ -2,7 +2,7 @@
 # (spring-boot-docker-compose). Credenciais apenas locais — nunca use em produção.
 services:
   postgres:
-    image: 'postgres:18-alpine'
+    image: 'postgres:19-alpine'
     environment:
       - 'POSTGRES_DB=app'
       - 'POSTGRES_USER=app'
